@@ -1,0 +1,44 @@
+# Python / FastAPI Backend .gitignore
+
+# ----------------------------------------------------
+# 1. Virtual Environment (CRITICAL)
+# This directory contains the Python interpreter and all installed packages (pip install ...)
+venv/
+env/
+*.venv
+
+# ----------------------------------------------------
+# 2. Sensitive Data and Credentials (CRITICAL)
+# Prevents publishing secret API keys or database connection strings.
+.env
+.env.local
+.flaskenv
+
+# ----------------------------------------------------
+# 3. Bytecode and Compiled Files
+# Python files compiled into optimized bytecode
+__pycache__/
+*.pyc
+
+# ----------------------------------------------------
+# 4. OS and Editor Files
+# Files created by the operating system or common editors
+.DS_Store
+.vscode/
+
+# ----------------------------------------------------
+# 5. Testing and Coverage Reports
+.pytest_cache/
+htmlcov/
+.coverage
+
+# ----------------------------------------------------
+# 6. MongoDB / Database Files
+# Files created by MongoDB drivers or local runs (if applicable)
+*.bson
+
+# ----------------------------------------------------
+# 7. Package Distribution and Installation Files
+dist/
+build/
+*.egg-info/
